@@ -1,0 +1,23 @@
+{
+  "name": "textcraft",
+  "owner": {
+    "name": "Matthijs-utf8",
+    "url": "https://github.com/Matthijs-utf8"
+  },
+  "metadata": {
+    "description": "Skills for writing and editing texts that people want to read."
+  },
+  "plugins": [
+    {
+      "name": "textcraft",
+      "source": "./plugins/textcraft",
+      "description": "Write and edit texts for people: a clear focus, a structure that carries it, and language that sounds human. Three skills: write, edit and voice, which builds a voice profile from your own texts and learns from your corrections. You stay in charge: textcraft proposes, you choose. English and Dutch.",
+      "version": "0.1.0",
+      "category": "skill",
+      "author": {
+        "name": "Matthijs-utf8",
+        "url": "https://github.com/Matthijs-utf8"
+      }
+    }
+  ]
+}
